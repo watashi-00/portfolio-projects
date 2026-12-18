@@ -1,7 +1,7 @@
 {
-  "tags": ["Backend", "Systems"],
-  "headline": ["BACKEND", "& SYSTEMS", "ENGINEER."],
-  "subtitle": "Architecting high-concurrency distributed systems, low-level runtimes, and high-throughput backend infrastructure.",
+  "tags": ["Backend", "Systems", "Platform"],
+  "headline": ["BACKEND, SYSTEMS", "& PLATFORM", "ENGINEER."],
+  "subtitle": "I build runtimes, gateways and backend infrastructure, then measure what they actually do under load.",
   "heroImage": "https://i.pinimg.com/736x/04/1f/44/041f446d60fe7b80e3d5bc9777fbd0c0.jpg",
   "ctaText": "See projects",
   "ctaHref": "#projects"

@@ -1,0 +1,16 @@
+{
+  "id": "",
+  "title": "Kumiworks",
+  "category": "Unity Systems Studio",
+  "year": "2026",
+  "desc": "Company selling single-license Unity systems. First product: Loot Audit, drop tables, pity rules and an economy simulator, validated on Unity 2022.3 and Unity 6.",
+  "tags": [
+    "Unity",
+    "C#",
+    "Editor Tooling",
+    "Game Economy"
+  ],
+  "github": "https://github.com/kumiworks",
+  "link": "https://kumiworks-59d.pages.dev/",
+  "featured": true
+}

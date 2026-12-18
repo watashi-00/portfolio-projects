@@ -1,0 +1,17 @@
+{
+  "id": "",
+  "title": "StudioSync",
+  "category": "Roblox Operations Infrastructure",
+  "year": "2026",
+  "desc": "Infrastructure for creating, validating and tracking operations inside Roblox experiences. Java 21 and Spring Boot backend with PostgreSQL as the state authority, Luau SDK on the game server, Go Discord bot and web dashboard. Running in production.",
+  "tags": [
+    "Java 21",
+    "Spring Boot",
+    "PostgreSQL",
+    "Luau",
+    "Go"
+  ],
+  "github": "https://github.com/watashi-00/studiosync",
+  "link": "https://studiosync.com.br",
+  "featured": true
+}

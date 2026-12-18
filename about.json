@@ -1,8 +1,8 @@
 {
   "tag": "about",
-  "headline": ["PRECISION", "ABOVE", "EVERYTHING."],
-  "paragraph1": "Backend and System Engineer with an architecture-first mindset. Focused on building scalable, reliable, and high-performance systems - from low-level implementation details to high-level distributed architectures.",
-  "paragraph2": "From Java/Spring and Rust ecosystems to high-throughput messaging and databases. Every layer is engineered for long-term stability, minimal latency, and effortless scale.",
+  "headline": ["MEASURE", "BEFORE", "CLAIMING."],
+  "paragraph1": "Backend, Systems & Platform Engineer. Most of my work sits below the framework: runtimes, concurrency, memory, protocols and the operational side of keeping them running.",
+  "paragraph2": "Java is the main tool, with C, Rust and Lua where the problem asks for them. Claims come with a benchmark, a log or a test that reproduces the failure.",
   "stats": [
     { "num": "48+", "label": "Projects" },
     { "num": "8", "label": "years of practical experience" },

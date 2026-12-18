@@ -1,0 +1,18 @@
+{
+  "id": "",
+  "title": "Aither",
+  "category": "Embeddable AI Runtime",
+  "year": "2026",
+  "desc": "Embeddable AI runtime: Lua core, native C transport layer, Java and TypeScript SDKs. It does not load weights or run inference; it connects applications to providers with agent lifecycle, tool limits and resource control. Published on npm, Maven Central and Docker.",
+  "tags": [
+    "Lua",
+    "C",
+    "Java",
+    "TypeScript",
+    "AI Runtime",
+    "Agent Loop"
+  ],
+  "github": "https://github.com/watashi-00/Aither",
+  "link": "none",
+  "featured": true
+}

@@ -1,0 +1,16 @@
+{
+  "id": "",
+  "title": "NVMe Neural Computing",
+  "category": "Research Article",
+  "year": "2026",
+  "desc": "Research write-up on storage-oriented neural computing: selective LM Head retrieval measured top1 1.000 on Pythia-160M with 256 to 512 KiB per token against 38.6 MB for the dense int8 head. FFN retrofit and trained PKM did not win at this scale, and the write-up says so.",
+  "tags": [
+    "Research",
+    "LLM Inference",
+    "Storage",
+    "Benchmarks"
+  ],
+  "github": "https://github.com/watashi-00/nvme-neural-computing",
+  "link": "none",
+  "featured": false
+}

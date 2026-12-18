@@ -2,9 +2,11 @@
   "tag": "contact",
   "marquee": "CONTACT",
   "headline": ["LET'S", "BUILD", "TOGETHER."],
-  "email": "watashi@hexacloud.net.br",
+  "email": "nova2948@gmail.com",
   "socialLinks": [
     { "label": "github", "href": "https://github.com/watashi-00" },
-    { "label": "email", "href": "mailto:watashi@hexacloud.net.br" }
+    { "label": "dev.to", "href": "https://dev.to/watashi00" },
+    { "label": "youtube", "href": "https://www.youtube.com/@WhenSystemsBreakTech" },
+    { "label": "email", "href": "mailto:nova2948@gmail.com" }
   ]
 }
