@@ -15,10 +15,6 @@
   "github": "https://github.com/watashi-00/gpu_setup",
   "link": "none",
   "featured": true,
-  "visual": {
-    "type": "svg",
-    "path": "svg/gpu-setup.svg"
-  },
   "skill_ids": [
     "wayland",
     "ebpf"

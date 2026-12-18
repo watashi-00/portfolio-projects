@@ -15,10 +15,6 @@
   "github": "https://github.com/watashi-00/source-overlay-plugin",
   "link": "none",
   "featured": true,
-  "visual": {
-    "type": "svg",
-    "path": "svg/source-overlay-plugin.svg"
-  },
   "skill_ids": [
     "java",
     "javacc"

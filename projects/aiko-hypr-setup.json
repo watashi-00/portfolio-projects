@@ -16,10 +16,6 @@
   "github": "https://github.com/watashi-00/AikoHyprSetup",
   "link": "https://watashi-00.github.io/AikoHyprSetup/",
   "featured": true,
-  "visual": {
-    "type": "svg",
-    "path": "svg/aiko-hypr-setup.svg"
-  },
   "skill_ids": [
     "wayland"
   ]

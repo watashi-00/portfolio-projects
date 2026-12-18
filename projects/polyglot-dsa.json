@@ -15,10 +15,6 @@
   "github": "https://github.com/watashi-00/polyglot-dsa",
   "link": "none",
   "featured": true,
-  "visual": {
-    "type": "svg",
-    "path": "svg/polyglot-dsa.svg"
-  },
   "skill_ids": [
     "cpp",
     "java"

@@ -14,10 +14,6 @@
   "github": "https://github.com/watashi-00/vitae",
   "link": "none",
   "featured": false,
-  "visual": {
-    "type": "svg",
-    "path": "svg/vitae.svg"
-  },
   "skill_ids": [
     "llm-subagents",
     "python-agent"

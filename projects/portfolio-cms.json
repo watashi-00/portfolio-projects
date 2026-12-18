@@ -3,7 +3,7 @@
   "title": "Serverless GitHub CMS & Portfolio",
   "category": "Frontend Architecture & Git-as-a-CMS",
   "year": "2026",
-  "desc": "Zero-backend dynamic portfolio architecture driven directly by a public GitHub repository. Fetches site copy, project visual schemas, and standalone SVGs via GitHub Raw CDN with client-side localStorage caching and instant query parameter cache invalidation.",
+  "desc": "This portfolio: a static site whose data lives as JSON in a Git repository, bundled at build time together with the SVG diagrams. No backend, no external CMS.",
   "tags": [
     "React 19",
     "TypeScript",

@@ -12,5 +12,9 @@
   ],
   "github": "https://github.com/watashi-00/nvme-neural-computing",
   "link": "none",
-  "featured": false
+  "featured": false,
+  "visual": {
+    "type": "svg",
+    "path": "svg/nvme-neural-computing.svg"
+  }
 }

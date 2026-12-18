@@ -13,5 +13,9 @@
   ],
   "github": "https://github.com/watashi-00/studiosync",
   "link": "https://studiosync.com.br",
-  "featured": true
+  "featured": true,
+  "visual": {
+    "type": "svg",
+    "path": "svg/studiosync.svg"
+  }
 }

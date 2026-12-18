@@ -14,5 +14,9 @@
   ],
   "github": "https://github.com/watashi-00/Aither",
   "link": "none",
-  "featured": true
+  "featured": true,
+  "visual": {
+    "type": "svg",
+    "path": "svg/aither.svg"
+  }
 }
